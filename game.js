@@ -1,10 +1,10 @@
 const stages = [
   {
     title: "Namierz sygnał",
-    text: "Antena wykryła trzy tony. Na panelu ktoś zostawił instrukcję: im więcej kresek, tym bliżej źródła.",
-    choices: ["Północ  ▰▰", "Wschód  ▰▰▰▰", "Południe  ▰"],
+    text: "Antena wykryła trzy tony. Gdsie sie udasz?",
+    choices: ["Północ", "Wschód ", "Południe"],
     answer: 1,
-    hint: "Szukaj kierunku z czterema kreskami."
+    hint: "Odtwórz transmisje glosową."
   },
   {
     title: "Przejdź przez wydmy",
