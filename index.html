@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#170e0a">
+<meta property="og:title" content="Sygnał z Arrakis">
+<meta property="og:description" content="Zaszyfrowana transmisja dla Ewy.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="baner-arrakis.png">
+<title>Sygnał z Arrakis</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="game.js" defer></script>
+</head>
+<body>
+<main class="terminal">
+  <header><span class="dot"></span> ARRAKIS <span class="date">10208 AG</span></header>
+  <section id="screen" aria-labelledby="title">
+    <p class="label" id="label">TRANSMISJA DLA EWY</p>
+    <h1 id="title" tabindex="-1">Sygnał<br>z Arrakis</h1>
+    <p id="description">Ewa, odebraliśmy sygnał spod wydm. Namierz go, a dowiesz się, gdzie czeka klucz do przesyłki.</p>
+    <div id="choices"><button type="button" id="start">Odbierz sygnał <span aria-hidden="true">→</span></button></div>
+    <p id="feedback" role="status"></p>
+  </section>
+  <footer id="progress" aria-label="Postęp"></footer>
+  <noscript>Włącz JavaScript, aby odebrać transmisję.</noscript>
+</main>
+</body>
+</html>
