@@ -1,7 +1,7 @@
 const stages = [
   {
     title: "Namierz sygnał",
-    text: "Antena wykryła trzy tony. Gdsie sie udasz?",
+    text: "Antena wykryła trzy tony. Gdzie sie udasz?",
     choices: ["Północ", "Wschód ", "Południe"],
     answer: 1,
     hint: "Odtwórz transmisje glosową."
